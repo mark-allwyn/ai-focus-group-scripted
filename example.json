@@ -1,0 +1,157 @@
+{
+  "title": "Lottery Messaging A/B – Full Test Script",
+  "overview": "End-to-end guide to test two advertising concepts for the National Lottery. Covers warm-up, two concepts, comparison, targeted probes, and wrap-up.",
+  "goals": [
+    "Understand current perceptions of lottery advertising",
+    "Gauge gut reactions to two directions",
+    "Identify believable and confusing elements",
+    "Capture improvement ideas and deal-breakers"
+  ],
+  "metadata": {
+    "moderator": "Moderator",
+    "agency": "Allwyn",
+    "topic": "Lottery Ad Concepts",
+    "sequence_hint": "Warm-up → Concept A → Concept B → Compare → Targeted → Wrap"
+  },
+  "variables": {
+    "TOPIC": "Lottery advertising",
+    "BRAND": "Allwyn",
+    "PRODUCT": "National Lottery",
+    "MARKET": "UK",
+    "CONCEPT_A_NAME": "Everyday Joy",
+    "CONCEPT_B_NAME": "Community Wins"
+  },
+  "stimuli": {
+    "SCRIPT_A": "{CONCEPT_A_NAME} – :30 concept read\nVoiceover: \"Small moments can feel big when luck joins in — a bus arrives on time, a coffee on a rainy day.\"\nSupers show quick vignettes of ordinary wins. Endline: \"Play {PRODUCT}. Celebrate the everyday.\"",
+    "SCRIPT_B": "{CONCEPT_B_NAME} – :30 concept read\nMontage of local projects funded by lottery proceeds: a youth centre, park lights, a community choir.\nVoiceover: \"When luck finds one, it lifts many.\" Endline: \"{PRODUCT} — Because communities win together.\""
+  },
+  "sections": [
+    {
+      "name": "Welcome & Ground Rules",
+      "duration_min": 5,
+      "notes": "Set tone; remind about respect and brevity.",
+      "steps": [
+        {
+          "type": "moderator_prompt",
+          "text": "Welcome! Thanks for joining to talk about {TOPIC} in {MARKET}. Please keep answers brief so everyone has room. No right/wrong answers."
+        },
+        {
+          "type": "question",
+          "question": "Quick intros: your first name and one small good thing from your week?"
+        }
+      ]
+    },
+    {
+      "name": "Warm-up: Lottery & Gaming Today",
+      "duration_min": 7,
+      "notes": "",
+      "steps": [
+        {
+          "type": "round_robin",
+          "question": "In one sentence, what’s the first thing that comes to mind about {TOPIC} in {MARKET}?"
+        },
+        {
+          "type": "question",
+          "question": "How often do you engage with lotteries or instant win games these days? (Why that often?)"
+        }
+      ]
+    },
+    {
+      "name": "Concept A: {CONCEPT_A_NAME}",
+      "duration_min": 10,
+      "notes": "Play/read A.",
+      "steps": [
+        {
+          "type": "read_script",
+          "text": "{SCRIPT_A}"
+        },
+        {
+          "type": "question",
+          "question": "Gut reaction to {CONCEPT_A_NAME} in 5–10 words?"
+        },
+        {
+          "type": "open_probe",
+          "question": "What, if anything, felt confusing or out of place?"
+        },
+        {
+          "type": "targeted_probe",
+          "question": "If you were hesitant about {CONCEPT_A_NAME}, what change would most improve it for you?",
+          "meta": {
+            "target": "hesitant_or_uncertain"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Concept B: {CONCEPT_B_NAME}",
+      "duration_min": 10,
+      "notes": "Play/read B.",
+      "steps": [
+        {
+          "type": "read_script",
+          "text": "{SCRIPT_B}"
+        },
+        {
+          "type": "question",
+          "question": "Gut reaction to {CONCEPT_B_NAME} in 5–10 words?"
+        },
+        {
+          "type": "open_probe",
+          "question": "What, if anything, felt most believable or motivating?"
+        }
+      ]
+    },
+    {
+      "name": "Compare A vs B",
+      "duration_min": 10,
+      "notes": "Encourage trade-offs, not just likes/dislikes.",
+      "steps": [
+        {
+          "type": "question",
+          "question": "If you had to choose, which better fits {BRAND} and {PRODUCT} in {MARKET} — and why?"
+        },
+        {
+          "type": "reaction_rounds",
+          "question": "React briefly to someone you agree or disagree with; add one new angle.",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "name": "Targeted Follow-ups",
+      "duration_min": 6,
+      "notes": "Draw out specifics from each camp.",
+      "steps": [
+        {
+          "type": "targeted_probe",
+          "question": "For those preferring {CONCEPT_A_NAME}: what is one change that would make {CONCEPT_B_NAME} work for you?",
+          "meta": {
+            "target": "prefers_A"
+          }
+        },
+        {
+          "type": "targeted_probe",
+          "question": "For those preferring {CONCEPT_B_NAME}: what is one change that would make {CONCEPT_A_NAME} work for you?",
+          "meta": {
+            "target": "prefers_B"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wrap-up",
+      "duration_min": 4,
+      "notes": "",
+      "steps": [
+        {
+          "type": "open_probe",
+          "question": "Any final advice to the {BRAND} team before we finish?"
+        },
+        {
+          "type": "moderator_prompt",
+          "text": "Thanks all — really helpful. That’s everything for today."
+        }
+      ]
+    }
+  ]
+}

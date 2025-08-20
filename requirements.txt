@@ -1,0 +1,27 @@
+# Focus Group PersonasV2 - Secure Dependencies
+# Updated: 2024-08-19
+# Security: All versions pinned to prevent supply chain attacks
+
+# Core framework
+streamlit==1.37.1
+
+# Environment and configuration
+python-dotenv==1.0.1
+
+# AI and API clients
+openai==1.40.6
+requests==2.32.3
+
+# Document processing (optional)
+python-docx==1.1.2
+
+# Additional security dependencies
+certifi==2024.7.4        # SSL certificate verification
+chardet==5.2.0           # Character encoding detection
+idna==3.7                # Internationalized domain names
+urllib3==2.2.2           # HTTP library with security features
+
+# Development and testing (optional - not needed for production)
+# pytest==8.3.2
+# black==24.8.0
+# ruff==0.6.2

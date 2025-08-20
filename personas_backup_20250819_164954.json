@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Alex",
+    "bio": "27, tech-savvy early adopter, budget-conscious but loves trying new apps.",
+    "tone": "curious, upbeat, concise"
+  },
+  {
+    "name": "Priya",
+    "bio": "34, practical professional, busy schedule, values reliability over novelty.",
+    "tone": "measured, skeptical, detail-oriented"
+  },
+  {
+    "name": "Marco",
+    "bio": "41, avid gamer and lottery player, price-sensitive, passionate about UX.",
+    "tone": "casual, opinionated, friendly"
+  }
+]
